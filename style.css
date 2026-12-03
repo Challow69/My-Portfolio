@@ -76,6 +76,22 @@ nav ul li a.active {
   border-bottom-color: var(--navy);
 }
 
+#aboutMeNav{
+  border-bottom-color: var(--navy);
+}
+
+#projectsNav{
+  border-bottom-color: var(--navy);
+}
+
+#skillsNav{
+  border-bottom-color: var(--navy);
+}
+
+#contactNav{
+  border-bottom-color: var(--navy);
+}
+
 #contactBtn {
   background: transparent;
   color: var(--dark-text);
@@ -244,11 +260,13 @@ footer a{
   text-decoration: none;
   align-items: center;
   display: flex;
+  
 }
 
 footer ul{
   list-style: none;
   display: flex;
+  padding: 0px 20px;
 }
 
 footer img{
