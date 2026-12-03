@@ -180,6 +180,7 @@ nav ul li a.active {
 
 #homeContentsDiv {
   padding-left: 332px;
+  padding-bottom: 40px;
 
 }
 
@@ -205,7 +206,6 @@ nav ul li a.active {
   align-items: center;
   padding-top: 20px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.27);
-  
   transition: transform 0.2s ease, box-shadow 0.2s ease
 }
 
@@ -252,7 +252,6 @@ footer {
   align-items: center;
   justify-content: center;
   display: flex;
-  margin-top: 20px;
 }
 
 footer a{
@@ -274,3 +273,69 @@ footer img{
   height: 25px;
 }
 
+.aboutMeContent{
+  display: flex;
+  width: 100%;
+  background-color: var(--cream);
+  padding-top: 25px;
+  padding-bottom: 40px;
+}
+
+#aboutMeImg {
+  width: 350px;
+  height: 350px;
+  border-radius: 20px;
+}
+
+#downloadResumeBtn{
+  align-items: center;
+  display: flex;
+  background-color: rgba(7, 11, 48, 0.884);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+
+.aboutMeContentLeft{
+  flex: 1;
+  align-items: center;
+  margin-left: 325px;
+}
+
+.aboutMeContentRight{
+  display: flex;
+  flex: 1;
+  margin-top: 83px;
+  padding-right: 125px;
+  align-items: flex-start;
+}
+
+.aboutMeContainer{             /* Keeps the total card width at 450px */
+  width: 400px;
+  border: 1px solid var(--border-gray);
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.27);
+  padding: 20px;
+}
+
+#aboutMeH2 {
+  padding-left: 20px;
+}
+
+#aboutMeH4{
+  padding-left: 20px;
+}
+
+.aboutMeUl{
+  font-size: 1.1rem;
+}
+
+#aboutMePLeft{
+  font-size: 1.1rem;
+}
