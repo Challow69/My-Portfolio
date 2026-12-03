@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --white: #FFFFFF;
+  --nav-gray: #D8DCE1;
+  --cream: #F4F0E6;
+  --navy: #243447;
+  --dark-text: #000000;
+  --light-text: #D8DFE6;
+  --peach-btn: #EED5BA;
+  --border-gray: #7D8997;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.myHeader {
+  display: flex;
+  min-height: 76px;
+}
+
+.nameDiv {
+  flex: 1; 
+  background-color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.headerH1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.headerH1 a {
+  text-decoration: none;
+  color: var(--dark-text);
+}
+
+.navDiv {
+  flex: 1;
+  background-color: var(--nav-gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--dark-text);
+  font-size: 0.95rem;
+  padding: 26px 4px;
+  border-bottom: 3px solid transparent;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  border-bottom-color: var(--navy);
+}
+
+#contactBtn {
+  background: transparent;
+  color: var(--dark-text);
+  border: 1px solid var(--dark-text);
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+#contactBtn:hover {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.imageDiv {
+  flex: 1;
+  background-color: var(--cream);
+  justify-content: flex-end;
+  align-items: center;
+  display: flex;
+}
+
+.imageDiv img {
+  width: 250px;
+  height: 250px;
+  border: 0px solid var(--cream);
+  transform: translateX(50%);
+  position: relative;
+  z-index: 10;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.textDiv {
+  flex: 2;
+  padding-left: 320px;
+  background-color: rgba(7, 11, 48, 0.884);
+  color: var(--white);
+  padding-top: 50px;
+  padding-bottom: 50px;
+  align-items: center;
+  padding-left: 160px;
+  padding-right: 40px;
+}
+
+.containerH2{
+  font-size: 2.5rem;
+}
+
+.containerP {
+  font-size: 1rem;
+  line-height: 1.5;
+  padding-bottom: 20px;
+  padding-right: 200px;
+}
+
+#viewProjectsBtn {
+  background-color: white;
+  color: var(--dark-text);
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#aResume {
+  padding-left: 20px;
+  color: var(--white);
+}
+
+#aResume:hover {
+  color: rgb(189, 189, 189);
+}
+
+#viewProjectsBtn:hover {
+  background-color: rgb(189, 189, 189);
+  
+}
+
+#homeContentsDiv {
+  padding-left: 332px;
+
+}
+
+#homeContentsDiv h1{
+  padding-top: 20px;
+  
+}
+
+.homeProjectsRow {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.homeProjectsContainer{
+  padding: 25px;             /* Creates equal space inside all 4 sides of the border */
+  box-sizing: border-box;    /* Keeps the total card width at 450px */
+  width: 400px;
+  border: 1px solid var(--border-gray);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.27);
+  
+  transition: transform 0.2s ease, box-shadow 0.2s ease
+}
+
+.homeProjectsContainer:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.14);
+}
+
+#homeContentsDiv img {
+  width: 350px;
+  height: 200px;
+  border-radius: 20px;
+}
+
+.homeProjectsContainer p {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;          /* Shows max 3 lines, then adds "..." */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+#homecontentsH2 {
+  padding-left: 20px;
+}
+
+.homeProjectBtn {
+  background-color: rgba(7, 11, 48, 0.884);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 15px;
+  cursor: pointer;
+  
+}
+
+.homeProjectBtn:hover {
+  background-color: rgba(58, 63, 109, 0.884);
+}
+
+footer {
+  background-color: rgba(7, 11, 48, 0.884);
+  color: white;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  margin-top: 20px;
+}
+
+footer a{
+  color: white;
+  text-decoration: none;
+  align-items: center;
+  display: flex;
+}
+
+footer ul{
+  list-style: none;
+  display: flex;
+}
+
+footer img{
+  width: 25px;
+  height: 25px;
+}
+
