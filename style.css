@@ -11,6 +11,10 @@
   --border-gray: #7D8997;
 }
 
+body {
+  background-color: var(--cream);
+}
+
 * {
   box-sizing: border-box;
   font-family: 'Poppins', sans-serif;
@@ -31,6 +35,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  background-color: #aca9a9af;
 }
 
 .headerH1 {
@@ -57,7 +62,7 @@ body {
 nav ul {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 50px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -76,19 +81,19 @@ nav ul li a.active {
   border-bottom-color: var(--navy);
 }
 
-#aboutMeNav{
+#aboutMeNav {
   border-bottom-color: var(--navy);
 }
 
-#projectsNav{
+#projectsNav {
   border-bottom-color: var(--navy);
 }
 
-#skillsNav{
+#skillsNav {
   border-bottom-color: var(--navy);
 }
 
-#contactNav{
+#contactNav {
   border-bottom-color: var(--navy);
 }
 
@@ -143,7 +148,7 @@ nav ul li a.active {
   padding-right: 40px;
 }
 
-.containerH2{
+.containerH2 {
   font-size: 2.5rem;
 }
 
@@ -184,7 +189,7 @@ nav ul li a.active {
 
 }
 
-#homeContentsDiv h1{
+#homeContentsDiv h1 {
   padding-top: 20px;
   
 }
@@ -195,7 +200,7 @@ nav ul li a.active {
   flex-wrap: wrap;
 }
 
-.homeProjectsContainer{
+.homeProjectsContainer {
   padding: 25px;             /* Creates equal space inside all 4 sides of the border */
   box-sizing: border-box;    /* Keeps the total card width at 450px */
   width: 400px;
@@ -254,7 +259,7 @@ footer {
   display: flex;
 }
 
-footer a{
+footer a {
   color: white;
   text-decoration: none;
   align-items: center;
@@ -262,18 +267,18 @@ footer a{
   
 }
 
-footer ul{
+footer ul {
   list-style: none;
   display: flex;
   padding: 0px 20px;
 }
 
-footer img{
+footer img {
   width: 25px;
   height: 25px;
 }
 
-.aboutMeContent{
+.aboutMeContent {
   display: flex;
   width: 100%;
   background-color: var(--cream);
@@ -298,7 +303,7 @@ footer img{
   line-height: 1.6;
 }
 
-#downloadResumeBtn{
+#downloadResumeBtn {
   align-items: center;
   display: flex;
   background-color: rgba(7, 11, 48, 0.884);
@@ -310,13 +315,13 @@ footer img{
   cursor: pointer;
 }
 
-#downloadResumeBtn:hover{
+#downloadResumeBtn:hover {
   background-color: rgba(58, 63, 109, 0.884);
 }
 
 
 
-.aboutMeContentRight{
+.aboutMeContentRight {
   display: flex;
   flex: 1;
   margin-top: 83px;
@@ -326,7 +331,7 @@ footer img{
   gap: 25px;
 }
 
-.aboutMeContainer{             /* Keeps the total card width at 450px */
+.aboutMeContainer {             /* Keeps the total card width at 450px */
   width: 400px;
   border: 1px solid var(--border-gray);
   background-color: white;
@@ -339,16 +344,79 @@ footer img{
   padding-left: 20px;
 }
 
-.aboutMeH4{
+.aboutMeH4 {
   padding-left: 20px;
 }
 
-.aboutMeUl{
+.aboutMeUl {
   font-size: 1.1rem;
 }
 
-#aboutMePLeft{
+#aboutMePLeft {
   font-size: 1.1rem;
+}
+
+.projectsHeaderDiv {
+  margin-left: 325px;
+}
+
+.projectsRow {
+  margin-left: 325px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding-bottom: 40px;
+}
+
+.projectsContainer {
+  padding: 25px;             /* Creates equal space inside all 4 sides of the border */
+  box-sizing: border-box;    /* Keeps the total card width at 450px */
+  width: 400px;
+  border: 1px solid var(--border-gray);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.27);
+  transition: transform 0.2s ease, box-shadow 0.2s ease
+
+}
+
+.projectsContainer:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.14);
+}
+
+.projectsImg {
+  width: 350px;
+  height: 200px;
+  border-radius: 20px;
+}
+
+.projectsP {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;          /* Shows max 3 lines, then adds "..." */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.projectsBtn {
+  background-color: rgba(7, 11, 48, 0.884);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.projectsBtn:hover {
+  background-color: rgba(58, 63, 109, 0.884);
+}
+
+.contactContent {
+  margin-left: 325px;;
 }
 
 
