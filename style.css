@@ -287,6 +287,17 @@ footer img{
   border-radius: 20px;
 }
 
+.aboutMeContentLeft {
+  flex: 1;
+  align-items: center;
+  margin-left: 325px;
+}
+
+.aboutMeContentLeft p {
+  max-width: 520px; /* Change to 350px if you want it to match the exact image width */
+  line-height: 1.6;
+}
+
 #downloadResumeBtn{
   align-items: center;
   display: flex;
@@ -299,13 +310,11 @@ footer img{
   cursor: pointer;
 }
 
-
-
-.aboutMeContentLeft{
-  flex: 1;
-  align-items: center;
-  margin-left: 325px;
+#downloadResumeBtn:hover{
+  background-color: rgba(58, 63, 109, 0.884);
 }
+
+
 
 .aboutMeContentRight{
   display: flex;
@@ -313,6 +322,8 @@ footer img{
   margin-top: 83px;
   padding-right: 125px;
   align-items: flex-start;
+  flex-direction: column;
+  gap: 25px;
 }
 
 .aboutMeContainer{             /* Keeps the total card width at 450px */
@@ -324,11 +335,11 @@ footer img{
   padding: 20px;
 }
 
-#aboutMeH2 {
+.aboutMeH2 {
   padding-left: 20px;
 }
 
-#aboutMeH4{
+.aboutMeH4{
   padding-left: 20px;
 }
 
@@ -339,3 +350,5 @@ footer img{
 #aboutMePLeft{
   font-size: 1.1rem;
 }
+
+
