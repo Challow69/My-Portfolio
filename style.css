@@ -430,6 +430,12 @@ footer img {
   padding-top: 10px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.27);
   background-color: white;
+  gap: 8px;
+  margin-bottom: 40px;
+}
+
+.contactLabel {
+  font-weight: bold;
 }
 
 .contactInput {
@@ -439,10 +445,6 @@ footer img {
   height: 35px
 }
 
-.containerH3 {
-  margin-top: 15px;    /* Space above each label (separates it from the previous input) */
-  margin-bottom: 5px;  /* Tight space between the label and its own input box */
-}
 
 .contactBtn {
   margin-top: 15px;
@@ -491,7 +493,7 @@ textarea {
   flex-direction: column;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.27);
   background-color: white;
-  margin-bottom: 203px;
+  margin-bottom: 243px;
 }
 
 .contactRow {
